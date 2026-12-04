@@ -1,0 +1,13 @@
+{
+  "qe_revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+  "qnli_revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "qnli_train_size": 6000,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_length": 256,
+  "batch_size": 32,
+  "threads": 4,
+  "use_local": false,
+  "skip_embeddings": false,
+  "total_seconds": 35.45
+}

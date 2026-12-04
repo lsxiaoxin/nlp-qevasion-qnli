@@ -1,0 +1,4 @@
+{
+  "best_tfidf": "tfidf_bigram",
+  "selection": "validation macro F1"
+}

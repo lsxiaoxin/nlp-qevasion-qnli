@@ -1,0 +1,7 @@
+﻿split,rows,missing_text_a,missing_text_b,mean_question_words,mean_answer_words,duplicate_pairs,labels
+qe_train,2249,0,0,14.536682970208982,302.12894619831036,32,"{'Ambivalent': 1332, 'Clear Reply': 706, 'Clear Non-Reply': 211}"
+qe_validation,609,0,0,14.863711001642036,304.0394088669951,7,"{'Ambivalent': 354, 'Clear Reply': 186, 'Clear Non-Reply': 69}"
+qe_test,308,0,0,15.25974025974026,326.3084415584416,0,"{'Ambivalent': 206, 'Clear Reply': 79, 'Clear Non-Reply': 23}"
+qnli_train,6000,0,0,9.813666666666666,26.50583333333333,0,"{'not_entailment': 3000, 'entailment': 3000}"
+qnli_validation,2713,0,0,10.061555473645411,27.33726502027276,0,"{'not_entailment': 1357, 'entailment': 1356}"
+qnli_test,2750,0,0,10.025454545454545,27.835636363636365,0,"{'not_entailment': 1404, 'entailment': 1346}"

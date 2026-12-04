@@ -1,0 +1,14 @@
+.venv/
+.deps/
+__pycache__/
+*.pyc
+data/
+cache/
+results/models/
+results/**/predictions.csv
+.env
+.env.*
+!.env.example
+*.doc
+*.docx
+*.pdf

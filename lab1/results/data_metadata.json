@@ -1,0 +1,81 @@
+{
+  "loaded_at_utc": "2026-12-04T15:28:36.619284+00:00",
+  "qevasion_revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+  "qnli_revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "qevasion_splits": {
+    "train": 3448,
+    "test": 308
+  },
+  "qnli_splits": {
+    "train": 104743,
+    "validation": 5463,
+    "test": 5463
+  },
+  "seed": 42,
+  "qe_fields": {
+    "train": [
+      "title",
+      "date",
+      "president",
+      "url",
+      "question_order",
+      "interview_question",
+      "interview_answer",
+      "gpt3.5_summary",
+      "gpt3.5_prediction",
+      "question",
+      "annotator_id",
+      "annotator1",
+      "annotator2",
+      "annotator3",
+      "inaudible",
+      "multiple_questions",
+      "affirmative_questions",
+      "index",
+      "clarity_label",
+      "evasion_label"
+    ],
+    "test": [
+      "title",
+      "date",
+      "president",
+      "url",
+      "question_order",
+      "interview_question",
+      "interview_answer",
+      "gpt3.5_summary",
+      "gpt3.5_prediction",
+      "question",
+      "annotator_id",
+      "annotator1",
+      "annotator2",
+      "annotator3",
+      "inaudible",
+      "multiple_questions",
+      "affirmative_questions",
+      "index",
+      "clarity_label",
+      "evasion_label"
+    ]
+  },
+  "qnli_fields": {
+    "train": [
+      "question",
+      "sentence",
+      "label",
+      "idx"
+    ],
+    "validation": [
+      "question",
+      "sentence",
+      "label",
+      "idx"
+    ],
+    "test": [
+      "question",
+      "sentence",
+      "label",
+      "idx"
+    ]
+  }
+}

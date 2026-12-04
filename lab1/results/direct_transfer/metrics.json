@@ -1,0 +1,37 @@
+{
+  "mapping": {
+    "Clear Reply": "entailment",
+    "Ambivalent": "not_entailment",
+    "Clear Non-Reply": "not_entailment"
+  },
+  "interpretation": "Exploratory proxy only: answer clarity is not equivalent to sentence entailment. No QNLI training used. Sum the two non-reply proxy probabilities and choose the larger binary proxy.",
+  "accuracy": 0.5101818181818182,
+  "macro_f1": 0.3384912296178777,
+  "classification_report": {
+    "entailment": {
+      "precision": 0.3333333333333333,
+      "recall": 0.0007429420505200594,
+      "f1-score": 0.0014825796886582653,
+      "support": 1346.0
+    },
+    "not_entailment": {
+      "precision": 0.5103749544958136,
+      "recall": 0.9985754985754985,
+      "f1-score": 0.6754998795470971,
+      "support": 1404.0
+    },
+    "accuracy": 0.5101818181818182,
+    "macro avg": {
+      "precision": 0.42185414391457343,
+      "recall": 0.4996592203130093,
+      "f1-score": 0.3384912296178777,
+      "support": 2750.0
+    },
+    "weighted avg": {
+      "precision": 0.423721128283196,
+      "recall": 0.5101818181818182,
+      "f1-score": 0.34559904841638484,
+      "support": 2750.0
+    }
+  }
+}

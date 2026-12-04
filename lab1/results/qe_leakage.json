@@ -1,0 +1,20 @@
+{
+  "original_train_test_shared_urls": 39,
+  "excluded_train_rows": 590,
+  "shared_url_examples": [
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-0",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1108",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1113",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1115",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1122",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1124",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1129",
+    "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1130"
+  ],
+  "train_test_shared_urls_after_exclusion": 0,
+  "train_val_shared_urls": 0,
+  "qe_train_missing_url_count": 0,
+  "note": "Training rows sharing an official test interview URL are excluded; internal validation is also grouped by URL."
+}

@@ -1,0 +1,326 @@
+{
+  "qe_majority_test": {
+    "accuracy": 0.6688311688311688,
+    "macro_precision": 0.22294372294372292,
+    "macro_recall": 0.3333333333333333,
+    "macro_f1": 0.26718547341115434,
+    "classification_report": {
+      "Clear Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 79.0
+      },
+      "Ambivalent": {
+        "precision": 0.6688311688311688,
+        "recall": 1.0,
+        "f1-score": 0.8015564202334631,
+        "support": 206.0
+      },
+      "Clear Non-Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 23.0
+      },
+      "accuracy": 0.6688311688311688,
+      "macro avg": {
+        "precision": 0.22294372294372292,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.26718547341115434,
+        "support": 308.0
+      },
+      "weighted avg": {
+        "precision": 0.4473351324000674,
+        "recall": 0.6688311688311688,
+        "f1-score": 0.5361059174288746,
+        "support": 308.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        79,
+        0
+      ],
+      [
+        0,
+        206,
+        0
+      ],
+      [
+        0,
+        23,
+        0
+      ]
+    ],
+    "labels": [
+      "Clear Reply",
+      "Ambivalent",
+      "Clear Non-Reply"
+    ]
+  },
+  "qe_sentence_transformer_test": {
+    "accuracy": 0.5292207792207793,
+    "macro_precision": 0.40548821494477355,
+    "macro_recall": 0.42437479183475735,
+    "macro_f1": 0.40706911959569814,
+    "classification_report": {
+      "Clear Reply": {
+        "precision": 0.3490566037735849,
+        "recall": 0.46835443037974683,
+        "f1-score": 0.4,
+        "support": 79.0
+      },
+      "Ambivalent": {
+        "precision": 0.7245508982035929,
+        "recall": 0.587378640776699,
+        "f1-score": 0.6487935656836461,
+        "support": 206.0
+      },
+      "Clear Non-Reply": {
+        "precision": 0.14285714285714285,
+        "recall": 0.21739130434782608,
+        "f1-score": 0.1724137931034483,
+        "support": 23.0
+      },
+      "accuracy": 0.5292207792207793,
+      "macro avg": {
+        "precision": 0.40548821494477355,
+        "recall": 0.42437479183475735,
+        "f1-score": 0.40706911959569814,
+        "support": 308.0
+      },
+      "weighted avg": {
+        "precision": 0.58480087991483,
+        "recall": 0.5292207792207793,
+        "f1-score": 0.5494058174422416,
+        "support": 308.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        37,
+        35,
+        7
+      ],
+      [
+        62,
+        121,
+        23
+      ],
+      [
+        7,
+        11,
+        5
+      ]
+    ],
+    "labels": [
+      "Clear Reply",
+      "Ambivalent",
+      "Clear Non-Reply"
+    ]
+  },
+  "qe_tfidf_bigram_test": {
+    "accuracy": 0.5227272727272727,
+    "macro_precision": 0.3952683311809442,
+    "macro_recall": 0.39512568282652333,
+    "macro_f1": 0.39297658862876256,
+    "classification_report": {
+      "Clear Reply": {
+        "precision": 0.26732673267326734,
+        "recall": 0.34177215189873417,
+        "f1-score": 0.3,
+        "support": 79.0
+      },
+      "Ambivalent": {
+        "precision": 0.7010869565217391,
+        "recall": 0.6262135922330098,
+        "f1-score": 0.6615384615384615,
+        "support": 206.0
+      },
+      "Clear Non-Reply": {
+        "precision": 0.21739130434782608,
+        "recall": 0.21739130434782608,
+        "f1-score": 0.21739130434782608,
+        "support": 23.0
+      },
+      "accuracy": 0.5227272727272727,
+      "macro avg": {
+        "precision": 0.3952683311809442,
+        "recall": 0.39512568282652333,
+        "f1-score": 0.39297658862876256,
+        "support": 308.0
+      },
+      "weighted avg": {
+        "precision": 0.5537101458593064,
+        "recall": 0.5227272727272727,
+        "f1-score": 0.5356393606393606,
+        "support": 308.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        27,
+        44,
+        8
+      ],
+      [
+        67,
+        129,
+        10
+      ],
+      [
+        7,
+        11,
+        5
+      ]
+    ],
+    "labels": [
+      "Clear Reply",
+      "Ambivalent",
+      "Clear Non-Reply"
+    ]
+  },
+  "qnli_majority_test": {
+    "accuracy": 0.4894545454545455,
+    "macro_precision": 0.24472727272727274,
+    "macro_recall": 0.5,
+    "macro_f1": 0.32861328125,
+    "classification_report": {
+      "entailment": {
+        "precision": 0.4894545454545455,
+        "recall": 1.0,
+        "f1-score": 0.6572265625,
+        "support": 1346.0
+      },
+      "not_entailment": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1404.0
+      },
+      "accuracy": 0.4894545454545455,
+      "macro avg": {
+        "precision": 0.24472727272727274,
+        "recall": 0.5,
+        "f1-score": 0.32861328125,
+        "support": 2750.0
+      },
+      "weighted avg": {
+        "precision": 0.2395657520661157,
+        "recall": 0.4894545454545455,
+        "f1-score": 0.3216825284090909,
+        "support": 2750.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1346,
+        0
+      ],
+      [
+        1404,
+        0
+      ]
+    ],
+    "labels": [
+      "entailment",
+      "not_entailment"
+    ]
+  },
+  "qnli_sentence_transformer_test": {
+    "accuracy": 0.724,
+    "macro_precision": 0.7246418908649536,
+    "macro_recall": 0.724467981525931,
+    "macro_f1": 0.7239868243627894,
+    "classification_report": {
+      "entailment": {
+        "precision": 0.7062543921293043,
+        "recall": 0.7466567607726597,
+        "f1-score": 0.7258938244853738,
+        "support": 1346.0
+      },
+      "not_entailment": {
+        "precision": 0.7430293896006028,
+        "recall": 0.7022792022792023,
+        "f1-score": 0.722079824240205,
+        "support": 1404.0
+      },
+      "accuracy": 0.724,
+      "macro avg": {
+        "precision": 0.7246418908649536,
+        "recall": 0.724467981525931,
+        "f1-score": 0.7239868243627894,
+        "support": 2750.0
+      },
+      "weighted avg": {
+        "precision": 0.7250296999291963,
+        "recall": 0.724,
+        "f1-score": 0.7239466039965675,
+        "support": 2750.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1005,
+        341
+      ],
+      [
+        418,
+        986
+      ]
+    ],
+    "labels": [
+      "entailment",
+      "not_entailment"
+    ]
+  },
+  "qnli_tfidf_unigram_test": {
+    "accuracy": 0.5727272727272728,
+    "macro_precision": 0.5726164644067194,
+    "macro_recall": 0.5713478365781486,
+    "macro_f1": 0.570148504795247,
+    "classification_report": {
+      "entailment": {
+        "precision": 0.5717884130982368,
+        "recall": 0.5059435364041605,
+        "f1-score": 0.5368545526212062,
+        "support": 1346.0
+      },
+      "not_entailment": {
+        "precision": 0.573444515715202,
+        "recall": 0.6367521367521367,
+        "f1-score": 0.6034424569692879,
+        "support": 1404.0
+      },
+      "accuracy": 0.5727272727272728,
+      "macro avg": {
+        "precision": 0.5726164644067194,
+        "recall": 0.5713478365781486,
+        "f1-score": 0.570148504795247,
+        "support": 2750.0
+      },
+      "weighted avg": {
+        "precision": 0.5726339287615893,
+        "recall": 0.5727272727272728,
+        "f1-score": 0.5708507045138269,
+        "support": 2750.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        681,
+        665
+      ],
+      [
+        510,
+        894
+      ]
+    ],
+    "labels": [
+      "entailment",
+      "not_entailment"
+    ]
+  }
+}

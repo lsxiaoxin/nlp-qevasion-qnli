@@ -1,0 +1,9 @@
+﻿task,model,validation_macro_f1,seconds
+qe,majority,0.24506749740394598,0.11
+qe,tfidf_unigram,0.4796015870693427,0.77
+qe,tfidf_bigram,0.524465278732155,2.12
+qnli,majority,0.3332514131236176,0.12
+qnli,tfidf_unigram,0.5888815846134894,0.45
+qnli,tfidf_bigram,0.5625455283828834,1.14
+qe,sentence_transformer,0.5007003236515459,0.44
+qnli,sentence_transformer,0.7235366976416073,0.43

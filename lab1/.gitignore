@@ -1,0 +1,8 @@
+.deps/
+.venv/
+__pycache__/
+data/
+cache/
+results/models/
+results/**/predictions.csv
+*.pyc
