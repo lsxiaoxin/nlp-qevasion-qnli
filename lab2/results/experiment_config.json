@@ -1,0 +1,70 @@
+{
+  "dataset": "nyu-mll/glue:qnli",
+  "revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "official_train_rows": 104743,
+  "excluded_overlapping_question_rows": 2,
+  "excluded_ids": [
+    {
+      "sample_id": "qnli_train-13916",
+      "idx": 13916
+    },
+    {
+      "sample_id": "qnli_train-87923",
+      "idx": 87923
+    }
+  ],
+  "train_pool_size": 104741,
+  "fractions": [
+    0.1,
+    0.3,
+    1.0
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "sampling": "stratified, 10% nested in 30%; complete eligible training pool run once",
+  "validation_test": "Lab1 fixed question-disjoint splits; 2713 validation, 2750 test",
+  "model": "TF-IDF unigram max_features=60000 sublinear_tf + class-balanced LogisticRegression max_iter=1000",
+  "thread_limit": 2,
+  "total_seconds": 33.769997358322144,
+  "test_metrics_note": "Descriptive evaluation for predefined data fractions, not used for hyperparameter selection",
+  "manifests": [
+    {
+      "run": "p010_seed11",
+      "train_ids_file": "results\\p010_seed11\\train_ids.csv",
+      "subset_size": 10474
+    },
+    {
+      "run": "p030_seed11",
+      "train_ids_file": "results\\p030_seed11\\train_ids.csv",
+      "subset_size": 31422
+    },
+    {
+      "run": "p010_seed22",
+      "train_ids_file": "results\\p010_seed22\\train_ids.csv",
+      "subset_size": 10474
+    },
+    {
+      "run": "p030_seed22",
+      "train_ids_file": "results\\p030_seed22\\train_ids.csv",
+      "subset_size": 31422
+    },
+    {
+      "run": "p010_seed33",
+      "train_ids_file": "results\\p010_seed33\\train_ids.csv",
+      "subset_size": 10474
+    },
+    {
+      "run": "p030_seed33",
+      "train_ids_file": "results\\p030_seed33\\train_ids.csv",
+      "subset_size": 31422
+    },
+    {
+      "run": "p100_seed42",
+      "train_ids_file": "results\\p100_seed42\\train_ids.csv",
+      "subset_size": 104741
+    }
+  ]
+}

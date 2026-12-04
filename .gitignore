@@ -6,6 +6,10 @@ data/
 cache/
 results/models/
 results/**/predictions.csv
+lab2/results/**/train_ids.csv
+lab2/results/**/*_predictions.csv
+lab2/repro.log
+lab2/experiment.log
 .env
 .env.*
 !.env.example
