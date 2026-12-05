@@ -1,0 +1,64 @@
+{
+  "method": "paired nonparametric bootstrap over unique question clusters on fixed QNLI test; fitted models and training data fixed",
+  "bootstrap_seed": 2026,
+  "replicates": 2000,
+  "question_clusters": 2050,
+  "test_rows": 2750,
+  "interpretation": "intervals quantify test-sample variability conditional on these trained models, not training or seed variability",
+  "models": {
+    "tfidf": {
+      "macro_f1": 0.570148504795247,
+      "bootstrap_95_percentile_ci": [
+        0.5530295764399694,
+        0.5869392302004788
+      ]
+    },
+    "pair": {
+      "macro_f1": 0.7239868243627894,
+      "bootstrap_95_percentile_ci": [
+        0.7078323344655286,
+        0.740666906772486
+      ]
+    },
+    "question_only": {
+      "macro_f1": 0.5028538049652861,
+      "bootstrap_95_percentile_ci": [
+        0.49008971439368565,
+        0.5155966154542648
+      ]
+    },
+    "sentence_only": {
+      "macro_f1": 0.5486770826349086,
+      "bootstrap_95_percentile_ci": [
+        0.5316715362933188,
+        0.5655614878258474
+      ]
+    }
+  },
+  "paired_differences": {
+    "pair_minus_tfidf": {
+      "difference": 0.15383831956754235,
+      "bootstrap_95_percentile_ci": [
+        0.13114719792175747,
+        0.17727262231370047
+      ],
+      "note": "exploratory interval; no multiple-testing adjustment"
+    },
+    "pair_minus_question_only": {
+      "difference": 0.2211330193975033,
+      "bootstrap_95_percentile_ci": [
+        0.20112156432258607,
+        0.24057668808646393
+      ],
+      "note": "exploratory interval; no multiple-testing adjustment"
+    },
+    "pair_minus_sentence_only": {
+      "difference": 0.17530974172788083,
+      "bootstrap_95_percentile_ci": [
+        0.15376670902142064,
+        0.19754640898907727
+      ],
+      "note": "exploratory interval; no multiple-testing adjustment"
+    }
+  }
+}

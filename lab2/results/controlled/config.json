@@ -1,0 +1,20 @@
+{
+  "train_pool": "Lab 1 fixed QNLI train, 6000 examples",
+  "fractions": [
+    10,
+    30,
+    100
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "100_percent_runs": 1,
+  "sample_rule": "stratified; 10% subset of 30% for each seed",
+  "evaluation": "unchanged Lab 1 validation/test",
+  "representation": "MiniLM fingerprint-verified cached unit vectors; concatenation [q,s,abs(q-s),q*s]",
+  "ablation": "question-only vs sentence-only vs pair, fixed 6000",
+  "timing_limit": "MiniLM fit times exclude encoder loading and preprocessing; not comparable as end-to-end CPU time",
+  "metric_usage": "exploratory comparison using the same test set after prior results had already been viewed; not an independent blind test"
+}

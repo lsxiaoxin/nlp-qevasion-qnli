@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.5029090909090909,
+  "macro_f1": 0.5028538049652861,
+  "classification_report": {
+    "entailment": {
+      "precision": 0.4926727145847872,
+      "recall": 0.524517087667162,
+      "f1-score": 0.5080964375674704,
+      "support": 1346.0
+    },
+    "not_entailment": {
+      "precision": 0.5140470766894457,
+      "recall": 0.4821937321937322,
+      "f1-score": 0.4976111723631018,
+      "support": 1404.0
+    },
+    "accuracy": 0.5029090909090909,
+    "macro avg": {
+      "precision": 0.5033598956371165,
+      "recall": 0.5033554099304471,
+      "f1-score": 0.5028538049652861,
+      "support": 2750.0
+    },
+    "weighted avg": {
+      "precision": 0.5035852980011293,
+      "recall": 0.5029090909090909,
+      "f1-score": 0.5027432330776763,
+      "support": 2750.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      706,
+      640
+    ],
+    [
+      727,
+      677
+    ]
+  ],
+  "prediction_seconds": 0.0015176000306382775
+}
